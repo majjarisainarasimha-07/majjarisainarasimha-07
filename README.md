@@ -276,13 +276,13 @@ A data analytics project focused on extracting actionable insights from student 
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=E5E7EB" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=majjarisainarasimha-07&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=E5E7EB" />
 
-<img height="175" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA" />
+<img height="175" src="https://github-readme-streak-stats.herokuapp.com/?user=majjarisainarasimha-07&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA" />
 
 <br/>
 
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E5E7EB" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=majjarisainarasimha-07&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E5E7EB" />
 
 </div>
 
@@ -292,7 +292,7 @@ A data analytics project focused on extracting actionable insights from student 
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7" />
+<img src="https://github-profile-trophy.vercel.app/?username=majjarisainarasimha-07&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7" />
 
 </div>
 
@@ -302,7 +302,7 @@ A data analytics project focused on extracting actionable insights from student 
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=EDE9FE&area=true&hide_border=true" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=majjarisainarasimha-07&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=EDE9FE&area=true&hide_border=true" />
 
 </div>
 
@@ -312,7 +312,7 @@ A data analytics project focused on extracting actionable insights from student 
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+<img src="https://raw.githubusercontent.com/majjarisainarasimha-07/majjarisainarasimha-07/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
 
 </div>
 
