@@ -304,17 +304,11 @@ A data analytics project focused on extracting actionable insights from student 
 
 </div>
 
----
+## 🐍 Contribution Snake
 
-## Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/majjarisainarasimha-07/majjarisainarasimha-07/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
-
-</div>
-
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/majjarisainarasimha-07/majjarisainarasimha-07/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+</p>
 
 ## Current Focus
 
